@@ -1,0 +1,105 @@
+
+:root {
+    --midnight: #1A1A2E; 
+    --deep-violet: #2C2C54; 
+    --steel-teal: #4A90A4; 
+    --ice-blue: #E8F4F8; 
+    --warm-white: #F5F5F0; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background-color: var(--midnight);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.hero-section, .services-section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.hero-content {
+    background-color: var(--ice-blue);
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.about-me {
+    background-color: var(--deep-violet);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.services-title {
+    background-color: var(--warm-white);
+    padding: 20px;
+    text-align: center;
+    color: var(--steel-teal);
+}
+
+.services-grid {
+    background-color: var(--warm-white);
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.service-card {
+    border: 2px solid var(--steel-teal);
+    padding: 20px;
+    width: 40%;
+    text-align: center;
+}
+
+
+.contact-me {
+    background-color: var(--deep-violet);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.contact-me ul {
+    list-style: none;
+    margin-top: 10px;
+}
